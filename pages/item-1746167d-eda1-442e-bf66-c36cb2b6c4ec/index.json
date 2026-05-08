@@ -2,16 +2,20 @@
     "id": "item-1746167d-eda1-442e-bf66-c36cb2b6c4ec",
     "indent": 0,
     "location": "pages/item-1746167d-eda1-442e-bf66-c36cb2b6c4ec/index.json",
-    "slug": "new-page",
-    "order": "2",
+    "slug": "specialization",
+    "order": 2,
     "parent": null,
-    "title": "New Page",
+    "title": "Specialization",
     "description": "",
     "metadata": {
         "created": 1778260812,
-        "updated": 1778260812,
+        "updated": 1778260836,
         "images": [],
-        "videos": []
+        "videos": [],
+        "published": true,
+        "hideInMenu": false,
+        "locked": false,
+        "readtime": 1
     },
-    "content": "<p></p>"
+    "content": "\n<p></p>\n"
 }

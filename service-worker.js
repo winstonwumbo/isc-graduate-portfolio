@@ -40,7 +40,7 @@
 var precacheConfig = [
     [
         "pages\/item-home-default-starter\/index.html",
-        "bSWE7jIpm1VdY0yA8r0eFg"
+        "wsxkJ9RDj2JHTlyqtdJHhw"
     ],
     [
         "pages\/item-1b37e4d8-d06b-48ba-9209-c49e5547481d\/index.html",

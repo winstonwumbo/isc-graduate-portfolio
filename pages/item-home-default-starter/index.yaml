@@ -11,15 +11,17 @@ metadata:
   published: true
   hideInMenu: false
   created: 1778258523
-  updated: 1778261976
+  updated: 1778262190
   locked: false
   readtime: 1
   videos: []
   images: []
 content: |2
 
-  <h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Name&#160;&#183; Major</h2>
-  <p>Use this page to introduce yourself</p>
-  <h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Personal Statement</h2>
+  <h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-1029919739">Name&#160;&#183; Major</h2>
+  <grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><p slot="col-2">You can provide a professional headshot here!</p><img src="https://cdn2.thecatapi.com/images/9j5.jpg" loading="lazy" slot="col-2"><p slot="col-1" data-style-guide="style-1" data-design-treatment="dropCap-sm" data-accent="2" data-border-radius="md">Use this page to provide a brief, friendly introduction to yourself. Share your name, your field of study, and what defines your academic identity.</p></grid-plate>
+  <h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2--1145405553">Personal Statement</h2>
   <p>Describe where you're coming from: your educational background, the experiences that shaped your path, and what led you to your current field. This is your chance to tell your story in your own voice.</p>
+  <h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Social Media</h2>
+  <p></p>
 ...

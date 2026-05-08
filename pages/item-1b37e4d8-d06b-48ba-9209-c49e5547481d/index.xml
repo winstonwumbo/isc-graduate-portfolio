@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</id>
+<indent>0</indent>
+<location>pages/item-1b37e4d8-d06b-48ba-9209-c49e5547481d/index.xml</location>
+<slug>new-page</slug>
+<order>1</order>
+<parent></parent>
+<title>New Page</title>
+<description></description>
+<metadata>
+<created>1778260765</created>
+<updated>1778260765</updated>
+<images>
+</images>
+<videos>
+</videos>
+</metadata>
+<content><![CDATA[<p></p>]]></content>
+</item>

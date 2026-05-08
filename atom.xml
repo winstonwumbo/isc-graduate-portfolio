@@ -34,13 +34,14 @@
   </entry>\n  <entry>
     <title>Specialization</title>
     <id>item-1746167d-eda1-442e-bf66-c36cb2b6c4ec</id>
-    <updated>2026-05-08T13:20:36-04:00</updated>
+    <updated>2026-05-08T13:31:10-04:00</updated>
     <published>2026-05-08T13:20:12-04:00</published>
-    <summary></summary>
+    <summary>Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace</summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/specialization"/>
     \n    <content type="html">
       <![CDATA[ 
 <p></p>
+<grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-1">Area of Specialization</h2><p slot="col-1">Column one content to replace</p><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-2">Best Example of Work</h2><p slot="col-2">Column two content to replace</p></grid-plate>
  ]]>
     </content>
   </entry>\n  <entry>

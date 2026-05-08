@@ -7,10 +7,10 @@
 <order>2</order>
 <parent></parent>
 <title>Specialization</title>
-<description></description>
+<description>Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace</description>
 <metadata>
 <created>1778260812</created>
-<updated>1778260836</updated>
+<updated>1778261470</updated>
 <images>
 </images>
 <videos>
@@ -22,5 +22,6 @@
 </metadata>
 <content><![CDATA[
 <p></p>
+<grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-1">Area of Specialization</h2><p slot="col-1">Column one content to replace</p><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-2">Best Example of Work</h2><p slot="col-2">Column two content to replace</p></grid-plate>
 ]]></content>
 </item>

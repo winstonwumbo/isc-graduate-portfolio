@@ -6,10 +6,11 @@ slug: specialization
 order: 2
 parent: ~
 title: Specialization
-description: ""
+description: Area of SpecializationColumn one content to replaceBest Example of WorkColumn
+  two content to replace
 metadata:
   created: 1778260812
-  updated: 1778260836
+  updated: 1778261470
   images: []
   videos: []
   published: true
@@ -19,4 +20,5 @@ metadata:
 content: |2
 
   <p></p>
+  <grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-1">Area of Specialization</h2><p slot="col-1">Column one content to replace</p><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-2">Best Example of Work</h2><p slot="col-2">Column two content to replace</p></grid-plate>
 ...

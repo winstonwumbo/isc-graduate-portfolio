@@ -72,22 +72,22 @@
         },
         {
             "id": "item-5c4cdc92-93c4-41da-bb7a-c494276aef1b",
-            "indent": "1",
+            "indent": 0,
             "location": "pages\/item-5c4cdc92-93c4-41da-bb7a-c494276aef1b\/index.html",
-            "slug": "domain-1",
+            "slug": "competencies\/domain-1",
             "order": 0,
             "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
-            "title": "Domain",
+            "title": "Domain 1",
             "description": "",
             "metadata": {
                 "created": "1778262468",
-                "updated": 1778262556,
+                "updated": 1778262643,
                 "images": [],
                 "videos": [],
                 "published": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": "1",
+                "readtime": 1,
                 "status": ""
             }
         },

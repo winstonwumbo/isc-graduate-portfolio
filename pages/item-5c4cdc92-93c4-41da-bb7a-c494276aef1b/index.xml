@@ -3,14 +3,14 @@
 <id>item-5c4cdc92-93c4-41da-bb7a-c494276aef1b</id>
 <indent>0</indent>
 <location>pages/item-5c4cdc92-93c4-41da-bb7a-c494276aef1b/index.xml</location>
-<slug>domain-1</slug>
-<order>3</order>
-<parent></parent>
-<title>Domain</title>
+<slug>competencies/domain-1</slug>
+<order>0</order>
+<parent>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</parent>
+<title>Domain 1</title>
 <description></description>
 <metadata>
 <created>1778262468</created>
-<updated>1778262484</updated>
+<updated>1778262643</updated>
 <images>
 </images>
 <videos>
@@ -19,6 +19,7 @@
 <hideInMenu></hideInMenu>
 <locked></locked>
 <readtime>1</readtime>
+<status></status>
 </metadata>
 <content><![CDATA[
 <p></p>

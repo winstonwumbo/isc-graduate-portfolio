@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>item-home-default-starter</id>
+<indent>0</indent>
+<location>pages/item-home-default-starter/index.xml</location>
+<slug>home</slug>
+<order>0</order>
+<parent></parent>
+<title>Home</title>
+<description></description>
+<metadata>
+<published>1</published>
+<hideInMenu></hideInMenu>
+<tags>
+</tags>
+<created>1778258523</created>
+<updated>1778258523</updated>
+</metadata>
+<content><![CDATA[<p>Edit this page to get started on your HAX site!</p>]]></content>
+</item>

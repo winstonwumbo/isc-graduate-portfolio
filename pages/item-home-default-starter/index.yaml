@@ -1,0 +1,17 @@
+---
+id: item-home-default-starter
+indent: 0
+location: pages/item-home-default-starter/index.yaml
+slug: home
+order: 0
+parent: ~
+title: Home
+description: ""
+metadata:
+  published: true
+  hideInMenu: false
+  tags: []
+  created: 1778258523
+  updated: 1778258523
+content: <p>Edit this page to get started on your HAX site!</p>
+...

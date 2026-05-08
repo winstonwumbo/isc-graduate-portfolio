@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>isc-graduate-portfolio</title>
+    <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/</link>
+    <description></description>
+    <copyright>Copyright (C) 2026 https://haxcms.ddev.site/sites/isc-graduate-portfolio</copyright>
+    <language>en</language>
+    <lastBuildDate>Fri, 08 May 2026 12:42:03 -0400</lastBuildDate>
+    <generator>HAXcms PHP</generator>
+    <atom:link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Home</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/home</link>
+      <description>Edit this page to get started on your HAX site!</description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/home</guid>
+      <pubDate>Fri, 08 May 2026 12:42:03 -0400</pubDate>
+    </item>
+  </channel>
+</rss>

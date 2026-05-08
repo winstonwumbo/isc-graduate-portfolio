@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>isc-graduate-portfolio</title>
+  <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/" rel="self" />
+  <subtitle></subtitle>
+  <updated>2026-05-08T12:42:03-04:00</updated>
+  <author>
+      <name></name>
+  </author>
+  <id>https://haxcms.ddev.site/sites/isc-graduate-portfolio/</id>\n  <entry>
+    <title>Home</title>
+    <id>item-home-default-starter</id>
+    <updated>2026-05-08T12:42:03-04:00</updated>
+    <published>2026-05-08T12:42:03-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/home"/>
+    \n    <content type="html">
+      <![CDATA[ <p>Edit this page to get started on your HAX site!</p> ]]>
+    </content>
+  </entry>
+</feed>

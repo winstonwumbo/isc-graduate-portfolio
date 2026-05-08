@@ -43,6 +43,10 @@ var precacheConfig = [
         "OsQQdmezF33n4sbNkl0BQ"
     ],
     [
+        "pages\/item-1b37e4d8-d06b-48ba-9209-c49e5547481d\/index.html",
+        "QC4gRsgiYFu37Zn31zUxGg"
+    ],
+    [
         "index.html",
         "nc5sjRVFi0fL8Efu02V9Zg"
     ],
@@ -80,7 +84,7 @@ var precacheConfig = [
     ],
     [
         "site.json",
-        "vNc3s9v5aMGPTxjZfiEdw"
+        "B11cOfZS6n6D45SWyDFIgQ"
     ],
     [
         "404.html",

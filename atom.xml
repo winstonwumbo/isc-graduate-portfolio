@@ -19,5 +19,17 @@
 <p>Edit this page to get started on your HAX site!</p>
  ]]>
     </content>
+  </entry>\n  <entry>
+    <title>Competencies</title>
+    <id>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</id>
+    <updated>2026-05-08T13:20:08-04:00</updated>
+    <published>2026-05-08T13:19:25-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<p></p>
+ ]]>
+    </content>
   </entry>
 </feed>

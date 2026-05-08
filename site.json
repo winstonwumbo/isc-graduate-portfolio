@@ -73,16 +73,20 @@
             "id": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
             "indent": 0,
             "location": "pages\/item-1b37e4d8-d06b-48ba-9209-c49e5547481d\/index.html",
-            "slug": "new-page",
-            "order": "1",
+            "slug": "competencies",
+            "order": 1,
             "parent": null,
-            "title": "New Page",
+            "title": "Competencies",
             "description": "",
             "metadata": {
                 "created": 1778260765,
-                "updated": 1778260765,
+                "updated": 1778260808,
                 "images": [],
-                "videos": []
+                "videos": [],
+                "published": true,
+                "hideInMenu": false,
+                "locked": false,
+                "readtime": 1
             }
         }
     ],

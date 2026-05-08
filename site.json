@@ -15,7 +15,7 @@
                 "canonical": true
             },
             "created": 1778258523,
-            "updated": 1778258523,
+            "updated": 1778262556,
             "git": {
                 "vendor": "github",
                 "branch": "gh-pages"
@@ -61,12 +61,34 @@
             "metadata": {
                 "published": true,
                 "hideInMenu": false,
-                "created": 1778258523,
-                "updated": 1778262426,
+                "created": "1778258523",
+                "updated": 1778262556,
                 "locked": false,
-                "readtime": 1,
+                "readtime": "1",
                 "videos": [],
-                "images": []
+                "images": [],
+                "status": ""
+            }
+        },
+        {
+            "id": "item-5c4cdc92-93c4-41da-bb7a-c494276aef1b",
+            "indent": "1",
+            "location": "pages\/item-5c4cdc92-93c4-41da-bb7a-c494276aef1b\/index.html",
+            "slug": "domain-1",
+            "order": 0,
+            "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "title": "Domain",
+            "description": "",
+            "metadata": {
+                "created": "1778262468",
+                "updated": 1778262556,
+                "images": [],
+                "videos": [],
+                "published": true,
+                "hideInMenu": false,
+                "locked": false,
+                "readtime": "1",
+                "status": ""
             }
         },
         {
@@ -79,14 +101,66 @@
             "title": "Competencies",
             "description": "",
             "metadata": {
-                "created": 1778260765,
-                "updated": 1778260808,
+                "created": "1778260765",
+                "updated": 1778262556,
                 "images": [],
                 "videos": [],
                 "published": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": "1",
+                "status": ""
+            }
+        },
+        {
+            "id": "item-4231bb9a-2190-4550-826b-6b785e7a692c",
+            "indent": "1",
+            "location": "pages\/item-4231bb9a-2190-4550-826b-6b785e7a692c\/index.html",
+            "slug": "competencies\/new-item",
+            "order": 1,
+            "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "title": "New item",
+            "description": "",
+            "metadata": {
+                "locked": false,
+                "created": 1778262556,
+                "images": [],
+                "videos": [],
+                "updated": 1778262556
+            }
+        },
+        {
+            "id": "item-a4e2aa62-e542-4a88-85cf-48516227e7a9",
+            "indent": "1",
+            "location": "pages\/item-a4e2aa62-e542-4a88-85cf-48516227e7a9\/index.html",
+            "slug": "competencies\/new-item-1",
+            "order": 2,
+            "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "title": "New item",
+            "description": "",
+            "metadata": {
+                "locked": false,
+                "created": 1778262556,
+                "images": [],
+                "videos": [],
+                "updated": 1778262556
+            }
+        },
+        {
+            "id": "item-3187c8f4-8546-433a-b713-9f4f3c855677",
+            "indent": "1",
+            "location": "pages\/item-3187c8f4-8546-433a-b713-9f4f3c855677\/index.html",
+            "slug": "competencies\/new-item-2",
+            "order": 3,
+            "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "title": "New item",
+            "description": "",
+            "metadata": {
+                "locked": false,
+                "created": 1778262556,
+                "images": [],
+                "videos": [],
+                "updated": 1778262556
             }
         },
         {
@@ -99,34 +173,15 @@
             "title": "Specialization",
             "description": "Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace",
             "metadata": {
-                "created": 1778260812,
-                "updated": 1778261470,
+                "created": "1778260812",
+                "updated": 1778262556,
                 "images": [],
                 "videos": [],
                 "published": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
-            }
-        },
-        {
-            "id": "item-5c4cdc92-93c4-41da-bb7a-c494276aef1b",
-            "indent": 0,
-            "location": "pages\/item-5c4cdc92-93c4-41da-bb7a-c494276aef1b\/index.html",
-            "slug": "domain-1",
-            "order": 3,
-            "parent": null,
-            "title": "Domain",
-            "description": "",
-            "metadata": {
-                "created": 1778262468,
-                "updated": 1778262484,
-                "images": [],
-                "videos": [],
-                "published": true,
-                "hideInMenu": false,
-                "locked": false,
-                "readtime": 1
+                "readtime": "1",
+                "status": ""
             }
         },
         {
@@ -139,14 +194,15 @@
             "title": "Publications",
             "description": "",
             "metadata": {
-                "created": 1778260850,
-                "updated": 1778260879,
+                "created": "1778260850",
+                "updated": 1778262556,
                 "images": [],
                 "videos": [],
                 "published": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": 1
+                "readtime": "1",
+                "status": ""
             }
         }
     ],

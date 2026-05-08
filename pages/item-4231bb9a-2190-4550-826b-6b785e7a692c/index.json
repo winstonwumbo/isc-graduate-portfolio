@@ -1,0 +1,18 @@
+{
+    "id": "item-4231bb9a-2190-4550-826b-6b785e7a692c",
+    "indent": "1",
+    "location": "pages/item-4231bb9a-2190-4550-826b-6b785e7a692c/index.json",
+    "slug": "competencies/new-item",
+    "order": 1,
+    "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+    "title": "New item",
+    "description": "",
+    "metadata": {
+        "locked": false,
+        "created": 1778262556,
+        "images": [],
+        "videos": [],
+        "updated": 1778262556
+    },
+    "content": "<p></p>"
+}

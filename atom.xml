@@ -3,14 +3,14 @@
   <title>isc-graduate-portfolio</title>
   <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/" rel="self" />
   <subtitle>skeleton from-skeleton</subtitle>
-  <updated>2026-05-08T12:42:03-04:00</updated>
+  <updated>2026-05-08T13:49:16-04:00</updated>
   <author>
       <name></name>
   </author>
   <id>https://haxcms.ddev.site/sites/isc-graduate-portfolio/</id>\n  <entry>
     <title>About Me</title>
     <id>item-home-default-starter</id>
-    <updated>2026-05-08T13:47:06-04:00</updated>
+    <updated>2026-05-08T13:49:16-04:00</updated>
     <published>2026-05-08T12:42:03-04:00</published>
     <summary>Edit this page to get started on your HAX site!</summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/about"/>
@@ -30,7 +30,7 @@
   </entry>\n  <entry>
     <title>Competencies</title>
     <id>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</id>
-    <updated>2026-05-08T13:20:08-04:00</updated>
+    <updated>2026-05-08T13:49:16-04:00</updated>
     <published>2026-05-08T13:19:25-04:00</published>
     <summary></summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies"/>
@@ -42,7 +42,7 @@
   </entry>\n  <entry>
     <title>Specialization</title>
     <id>item-1746167d-eda1-442e-bf66-c36cb2b6c4ec</id>
-    <updated>2026-05-08T13:31:10-04:00</updated>
+    <updated>2026-05-08T13:49:16-04:00</updated>
     <published>2026-05-08T13:20:12-04:00</published>
     <summary>Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace</summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/specialization"/>
@@ -55,7 +55,7 @@
   </entry>\n  <entry>
     <title>Publications</title>
     <id>item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072</id>
-    <updated>2026-05-08T13:21:19-04:00</updated>
+    <updated>2026-05-08T13:49:16-04:00</updated>
     <published>2026-05-08T13:20:50-04:00</published>
     <summary></summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/publications"/>
@@ -67,7 +67,7 @@
   </entry>\n  <entry>
     <title>Domain</title>
     <id>item-5c4cdc92-93c4-41da-bb7a-c494276aef1b</id>
-    <updated>2026-05-08T13:48:04-04:00</updated>
+    <updated>2026-05-08T13:49:16-04:00</updated>
     <published>2026-05-08T13:47:48-04:00</published>
     <summary></summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/domain-1"/>
@@ -75,6 +75,36 @@
       <![CDATA[ 
 <p></p>
  ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>New item</title>
+    <id>item-4231bb9a-2190-4550-826b-6b785e7a692c</id>
+    <updated>2026-05-08T13:49:16-04:00</updated>
+    <published>2026-05-08T13:49:16-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/new-item"/>
+    \n    <content type="html">
+      <![CDATA[ <p></p> ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>New item</title>
+    <id>item-a4e2aa62-e542-4a88-85cf-48516227e7a9</id>
+    <updated>2026-05-08T13:49:16-04:00</updated>
+    <published>2026-05-08T13:49:16-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/new-item-1"/>
+    \n    <content type="html">
+      <![CDATA[ <p></p> ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>New item</title>
+    <id>item-3187c8f4-8546-433a-b713-9f4f3c855677</id>
+    <updated>2026-05-08T13:49:16-04:00</updated>
+    <published>2026-05-08T13:49:16-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/new-item-2"/>
+    \n    <content type="html">
+      <![CDATA[ <p></p> ]]>
     </content>
   </entry>
 </feed>

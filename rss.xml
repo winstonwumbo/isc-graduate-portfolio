@@ -3,17 +3,17 @@
   <channel>
     <title>isc-graduate-portfolio</title>
     <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/</link>
-    <description></description>
+    <description>skeleton from-skeleton</description>
     <copyright>Copyright (C) 2026 https://haxcms.ddev.site/sites/isc-graduate-portfolio</copyright>
-    <language>en</language>
+    <language>en-US</language>
     <lastBuildDate>Fri, 08 May 2026 12:42:03 -0400</lastBuildDate>
     <generator>HAXcms PHP</generator>
     <atom:link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Home</title>
-      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/home</link>
+      <title>About</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/about</link>
       <description>Edit this page to get started on your HAX site!</description>
-      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/home</guid>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/about</guid>
       <pubDate>Fri, 08 May 2026 12:42:03 -0400</pubDate>
     </item>
   </channel>

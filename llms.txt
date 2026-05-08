@@ -1,5 +1,7 @@
 # isc-graduate-portfolio
 
+> skeleton from-skeleton
+
 HAXcms is a file-based CMS: authored pages and metadata are stored as portable files, not locked into a database-only workflow.
 The canonical site structure is `site.json`, represented in JSON Outline Schema (`id`, `parent`, `order`, `slug`, `location`, and `metadata`).
 Use HAX CLI and ecosystem tooling to maintain human-authored content while keeping machine-readable outputs synchronized.
@@ -10,7 +12,7 @@ Managed files (feeds, search indexes, manifests, and this `llms.txt`) are genera
 - [llms.txt](https://haxcms.ddev.site/sites/isc-graduate-portfolio/llms.txt): LLM-oriented guide to this site and its machine-readable resources.
 
 ## Pages
-- [Home](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-home-default-starter/index.md)
+- [About](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-home-default-starter/index.md): Edit this page to get started on your HAX site!
 
 ## Optional
 - [Search index](https://haxcms.ddev.site/sites/isc-graduate-portfolio/lunrSearchIndex.json): Lunr corpus for quick full-text retrieval.

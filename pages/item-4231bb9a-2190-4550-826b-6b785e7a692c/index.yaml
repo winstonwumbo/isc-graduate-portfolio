@@ -2,17 +2,17 @@
 id: item-4231bb9a-2190-4550-826b-6b785e7a692c
 indent: 0
 location: pages/item-4231bb9a-2190-4550-826b-6b785e7a692c/index.yaml
-slug: competencies/new-item
+slug: competencies/domain-2
 order: 1
 parent: item-1b37e4d8-d06b-48ba-9209-c49e5547481d
-title: New item
+title: Domain 2
 description: ""
 metadata:
   locked: false
   created: 1778262556
   images: []
   videos: []
-  updated: 1778262605
+  updated: 1778262623
   published: true
   hideInMenu: false
   readtime: 1

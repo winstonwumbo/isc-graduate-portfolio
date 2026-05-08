@@ -30,25 +30,29 @@
   </entry>\n  <entry>
     <title>Competencies</title>
     <id>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</id>
-    <updated>2026-05-08T14:16:00-04:00</updated>
+    <updated>2026-05-08T14:17:39-04:00</updated>
     <published>2026-05-08T13:19:25-04:00</published>
     <summary>TimelinelAreas of ExpertiseCurriculum VitaeShare a link to your most up-to-date CV in NIH-style!</summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies"/>
     \n    <content type="html">
       <![CDATA[ 
-<p>Describe a snapshot of your academic and professional development. This page should highlight: your prior experience, what you've mastered, new achievements, and where you're headed. Keep your content current and revisit it each semester!</p>
-<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2--2012006303">Timeline</h2>
+<p>Describe a snapshot of your academic and professional development. This page should highlight: your prior experience, what you've mastered, and what your plans are. Keep your content current and revisit it each semester!</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2--2012006303">Career Timeline</h2>
 <p>&#60;Placeholder for career-timeline tag&#62;</p>
 <grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-1">Areas of Expertise</h2><ul slot="col-1"><li>Share a list of the theoretical orientation, methodological approaches, technical competencies, and/or professional competencies that you feel strongest in</li></ul>
+
 <h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-2">Curriculum Vitae</h2><p slot="col-2"><i>Provide your most up-to-date CV in NIH-style!</i></p>
+
 <iframe-loader slot="col-2" height="1000" width="100%" source="https://www.cte.iup.edu/cte/Resources/PDF_TestPage.pdf" is-pdf><iframe slot="col-2" height="1000" width="100%" src="https://www.cte.iup.edu/cte/Resources/PDF_TestPage.pdf"></iframe></iframe-loader>
 
+
 </grid-plate>
-<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Certifications</h2>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-492572441">Certifications</h2>
 <p>Include links to any formal certifications or licenses you have earned. This includes SARI and CITI training programs!</p>
 <ul><li><a href="https://hax.psu.edu" target="_blank">Link to a certification</a></li>
+
 </ul>
-<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Professional Aspirations</h2>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-555753100">Ongoing Aspirations</h2>
 <p>Where are you going from here? Describe your short-term and long-term professional goals. What roles, projects, or impact are you working toward?</p>
  ]]>
     </content>

@@ -79,12 +79,14 @@
   </entry>\n  <entry>
     <title>New item</title>
     <id>item-4231bb9a-2190-4550-826b-6b785e7a692c</id>
-    <updated>2026-05-08T13:49:16-04:00</updated>
+    <updated>2026-05-08T13:50:05-04:00</updated>
     <published>2026-05-08T13:49:16-04:00</published>
     <summary></summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/new-item"/>
     \n    <content type="html">
-      <![CDATA[ <p></p> ]]>
+      <![CDATA[ 
+<p></p>
+ ]]>
     </content>
   </entry>\n  <entry>
     <title>New item</title>

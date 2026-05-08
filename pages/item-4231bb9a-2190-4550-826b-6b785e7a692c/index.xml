@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>item-4231bb9a-2190-4550-826b-6b785e7a692c</id>
-<indent>1</indent>
+<indent>0</indent>
 <location>pages/item-4231bb9a-2190-4550-826b-6b785e7a692c/index.xml</location>
 <slug>competencies/new-item</slug>
 <order>1</order>
@@ -15,7 +15,12 @@
 </images>
 <videos>
 </videos>
-<updated>1778262556</updated>
+<updated>1778262605</updated>
+<published>1</published>
+<hideInMenu></hideInMenu>
+<readtime>1</readtime>
 </metadata>
-<content><![CDATA[<p></p>]]></content>
+<content><![CDATA[
+<p></p>
+]]></content>
 </item>

@@ -7,10 +7,10 @@
 <order>3</order>
 <parent></parent>
 <title>Publications</title>
-<description></description>
+<description>&lt;Placeholder for citation-builder tag&gt;</description>
 <metadata>
 <created>1778260850</created>
-<updated>1778260879</updated>
+<updated>1778264295</updated>
 <images>
 </images>
 <videos>
@@ -19,8 +19,9 @@
 <hideInMenu></hideInMenu>
 <locked></locked>
 <readtime>1</readtime>
+<status></status>
 </metadata>
 <content><![CDATA[
-<p></p>
+<p>&#60;Placeholder for citation-builder tag&#62;</p>
 ]]></content>
 </item>

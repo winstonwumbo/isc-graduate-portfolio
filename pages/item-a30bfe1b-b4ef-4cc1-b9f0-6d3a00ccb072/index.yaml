@@ -6,17 +6,18 @@ slug: publications
 order: 3
 parent: ~
 title: Publications
-description: ""
+description: <Placeholder for citation-builder tag>
 metadata:
-  created: 1778260850
-  updated: 1778260879
+  created: "1778260850"
+  updated: 1778264295
   images: []
   videos: []
   published: true
   hideInMenu: false
   locked: false
   readtime: 1
+  status: ""
 content: |2
 
-  <p></p>
+  <p>&#60;Placeholder for citation-builder tag&#62;</p>
 ...

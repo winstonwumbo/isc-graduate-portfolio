@@ -1,0 +1,17 @@
+{
+    "id": "item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072",
+    "indent": 0,
+    "location": "pages/item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072/index.json",
+    "slug": "new-page",
+    "order": "3",
+    "parent": null,
+    "title": "New Page",
+    "description": "",
+    "metadata": {
+        "created": 1778260850,
+        "updated": 1778260850,
+        "images": [],
+        "videos": []
+    },
+    "content": "<p></p>"
+}

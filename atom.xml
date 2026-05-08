@@ -30,13 +30,18 @@
   </entry>\n  <entry>
     <title>Competencies</title>
     <id>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</id>
-    <updated>2026-05-08T13:49:16-04:00</updated>
+    <updated>2026-05-08T14:03:30-04:00</updated>
     <published>2026-05-08T13:19:25-04:00</published>
-    <summary></summary>
+    <summary>TimelinelAreas of ExpertiseCurriculum VitaeShare a link to your most up-to-date CV in NIH-style!</summary>
     <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies"/>
     \n    <content type="html">
       <![CDATA[ 
 <p></p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Timeline</h2>
+<p>l</p>
+<p></p>
+<grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-1">Areas of Expertise</h2><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-2">Curriculum Vitae</h2><p slot="col-2">Share a link to your most up-to-date CV in NIH-style!</p><iframe-loader slot="col-2" source="https://www.cte.iup.edu/cte/Resources/PDF_TestPage.pdf" height="1000" width="100%" is-pdf><iframe src="https://www.cte.iup.edu/cte/Resources/PDF_TestPage.pdf" slot="col-2" height="1000" width="100%"></iframe></iframe-loader>
+</grid-plate>
  ]]>
     </content>
   </entry>\n  <entry>

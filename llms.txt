@@ -15,6 +15,7 @@ Managed files (feeds, search indexes, manifests, and this `llms.txt`) are genera
 - [About Me](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-home-default-starter/index.md): Edit this page to get started on your HAX site!
 - [Competencies](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-1b37e4d8-d06b-48ba-9209-c49e5547481d/index.md)
 - [Specialization](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-1746167d-eda1-442e-bf66-c36cb2b6c4ec/index.md): Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace
+- [Domain](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-5c4cdc92-93c4-41da-bb7a-c494276aef1b/index.md)
 - [Publications](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072/index.md)
 
 ## Optional

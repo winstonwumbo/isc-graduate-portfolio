@@ -48,7 +48,7 @@ var precacheConfig = [
     ],
     [
         "pages\/item-1b37e4d8-d06b-48ba-9209-c49e5547481d\/index.html",
-        "VN1Th7iSSdB7Kvp49mVsA"
+        "dpJKOoHtB7xlOYrW3Xf5aA"
     ],
     [
         "pages\/item-4231bb9a-2190-4550-826b-6b785e7a692c\/index.html",

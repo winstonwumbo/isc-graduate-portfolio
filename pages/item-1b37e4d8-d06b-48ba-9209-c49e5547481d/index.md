@@ -1,6 +1,6 @@
 Describe a snapshot of your academic and professional development. This page should highlight: your prior experience, what you've mastered, and what your plans are. Keep your content current and revisit it each semester!
 
-## Career Timeline
+## Your Timeline
 
 &#60;Placeholder for career-timeline tag&#62;
 
@@ -23,6 +23,6 @@ Include links to any formal certifications or licenses you have earned. This inc
 
 - [Link to a certification](https://hax.psu.edu)
 
-## Ongoing Aspirations
+## Future Aspirations
 
 Where are you going from here? Describe your short-term and long-term professional goals. What roles, projects, or impact are you working toward?

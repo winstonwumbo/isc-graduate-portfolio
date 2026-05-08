@@ -6,13 +6,13 @@
 <slug>about</slug>
 <order>0</order>
 <parent></parent>
-<title>About</title>
+<title>About Me</title>
 <description>Edit this page to get started on your HAX site!</description>
 <metadata>
 <published>1</published>
 <hideInMenu></hideInMenu>
 <created>1778258523</created>
-<updated>1778260756</updated>
+<updated>1778261976</updated>
 <locked></locked>
 <readtime>1</readtime>
 <videos>
@@ -21,6 +21,9 @@
 </images>
 </metadata>
 <content><![CDATA[
-<p>Edit this page to get started on your HAX site!</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Name&#160;&#183; Major</h2>
+<p>Use this page to introduce yourself</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Personal Statement</h2>
+<p>Describe where you're coming from: your educational background, the experiences that shaped your path, and what led you to your current field. This is your chance to tell your story in your own voice.</p>
 ]]></content>
 </item>

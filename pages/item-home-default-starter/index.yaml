@@ -5,18 +5,21 @@ location: pages/item-home-default-starter/index.yaml
 slug: about
 order: 0
 parent: ~
-title: About
+title: About Me
 description: Edit this page to get started on your HAX site!
 metadata:
   published: true
   hideInMenu: false
   created: 1778258523
-  updated: 1778260756
+  updated: 1778261976
   locked: false
   readtime: 1
   videos: []
   images: []
 content: |2
 
-  <p>Edit this page to get started on your HAX site!</p>
+  <h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Name&#160;&#183; Major</h2>
+  <p>Use this page to introduce yourself</p>
+  <h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs">Personal Statement</h2>
+  <p>Describe where you're coming from: your educational background, the experiences that shaped your path, and what led you to your current field. This is your chance to tell your story in your own voice.</p>
 ...

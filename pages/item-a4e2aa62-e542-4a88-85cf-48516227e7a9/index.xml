@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
 <id>item-a4e2aa62-e542-4a88-85cf-48516227e7a9</id>
-<indent>1</indent>
+<indent>0</indent>
 <location>pages/item-a4e2aa62-e542-4a88-85cf-48516227e7a9/index.xml</location>
-<slug>competencies/new-item-1</slug>
+<slug>competencies/domain-3</slug>
 <order>2</order>
 <parent>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</parent>
-<title>New item</title>
+<title>Domain 3</title>
 <description></description>
 <metadata>
 <locked></locked>
@@ -15,7 +15,12 @@
 </images>
 <videos>
 </videos>
-<updated>1778262556</updated>
+<updated>1778262662</updated>
+<published>1</published>
+<hideInMenu></hideInMenu>
+<readtime>1</readtime>
 </metadata>
-<content><![CDATA[<p></p>]]></content>
+<content><![CDATA[
+<p></p>
+]]></content>
 </item>

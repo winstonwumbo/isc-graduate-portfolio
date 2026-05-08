@@ -89,14 +89,16 @@
  ]]>
     </content>
   </entry>\n  <entry>
-    <title>New item</title>
+    <title>Domain 3</title>
     <id>item-a4e2aa62-e542-4a88-85cf-48516227e7a9</id>
-    <updated>2026-05-08T13:49:16-04:00</updated>
+    <updated>2026-05-08T13:51:02-04:00</updated>
     <published>2026-05-08T13:49:16-04:00</published>
     <summary></summary>
-    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/new-item-1"/>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-3"/>
     \n    <content type="html">
-      <![CDATA[ <p></p> ]]>
+      <![CDATA[ 
+<p></p>
+ ]]>
     </content>
   </entry>\n  <entry>
     <title>New item</title>

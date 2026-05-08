@@ -183,13 +183,13 @@
             "description": "Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace",
             "metadata": {
                 "created": "1778260812",
-                "updated": 1778262556,
+                "updated": 1778264818,
                 "images": [],
                 "videos": [],
                 "published": true,
                 "hideInMenu": false,
                 "locked": false,
-                "readtime": "1",
+                "readtime": 1,
                 "status": ""
             }
         },

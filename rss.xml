@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>isc-graduate-portfolio</title>
+    <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/</link>
+    <description>skeleton from-skeleton</description>
+    <copyright>Copyright (C) 2026 https://haxcms.ddev.site/sites/isc-graduate-portfolio</copyright>
+    <language>en-US</language>
+    <lastBuildDate>Fri, 08 May 2026 13:49:16 -0400</lastBuildDate>
+    <generator>HAXcms PHP</generator>
+    <atom:link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>About Me</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/about</link>
+      <description>Name · Major Use this page to provide a brief, friendly introduction to yourself. Share your name, your field of study, and what defines your academic identity. Personal Statement Describe where you&apos;re coming from: your educational background, the experiences that shaped your path, and what led you to your current field. This is your chance to tell your story in your own voice. Social Media</description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/about</guid>
+      <pubDate>Fri, 08 May 2026 12:42:03 -0400</pubDate>
+    </item>
+    <item>
+      <title>Competencies</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies</link>
+      <description>Describe a snapshot of your academic and professional development. This page should highlight: your prior experience, what you&apos;ve mastered, and what your plans are. Keep your content current and revisit it each semester! Your Timeline &lt;Placeholder for career-timeline tag&gt; Areas of ExpertiseShare a list of the theoretical orientation, methodological approaches, technical competencies, and/or professional competencies that you feel strongest in Curriculum VitaeProvide your most up-to-date CV in...</description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies</guid>
+      <pubDate>Fri, 08 May 2026 13:19:25 -0400</pubDate>
+    </item>
+    <item>
+      <title>Specialization</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/specialization</link>
+      <description>Showcase the depth of your knowledge and the quality of your work. Describe the specific topics you have explored through research, advanced coursework, or independent study. Be sure to include relevant figures and links to enhance each statement! Area of SpecializationTell us about your current research focus, state of projects, and your desired end goal for each!Best Example of WorkTell us about your most impressive research contribution! What are you proud of as a portfolio piece?</description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/specialization</guid>
+      <pubDate>Fri, 08 May 2026 13:20:12 -0400</pubDate>
+    </item>
+    <item>
+      <title>Publications</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/publications</link>
+      <description>Share what you&apos;ve published, which journals you publish to, and the organizations you work with! We want to hear the impact factor of your works. Make sure to include both a DOI and direct link to each item (when possible)! &lt;Placeholder for citation-builder tag&gt;</description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/publications</guid>
+      <pubDate>Fri, 08 May 2026 13:20:50 -0400</pubDate>
+    </item>
+    <item>
+      <title>Domain 1</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-1</link>
+      <description></description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-1</guid>
+      <pubDate>Fri, 08 May 2026 13:47:48 -0400</pubDate>
+    </item>
+    <item>
+      <title>Domain 2</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-2</link>
+      <description></description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-2</guid>
+      <pubDate>Fri, 08 May 2026 13:49:16 -0400</pubDate>
+    </item>
+    <item>
+      <title>Domain 3</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-3</link>
+      <description></description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-3</guid>
+      <pubDate>Fri, 08 May 2026 13:49:16 -0400</pubDate>
+    </item>
+    <item>
+      <title>Domain 4</title>
+      <link>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-4</link>
+      <description></description>
+      <guid>https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-4</guid>
+      <pubDate>Fri, 08 May 2026 13:49:16 -0400</pubDate>
+    </item>
+  </channel>
+</rss>

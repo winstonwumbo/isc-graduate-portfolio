@@ -1,0 +1,219 @@
+{
+    "id": "6e2f0f55-fdb3-49c0-b709-47b98b7a5e99",
+    "title": "isc-graduate-portfolio",
+    "author": "",
+    "description": "skeleton from-skeleton",
+    "license": "by-sa",
+    "metadata": {
+        "author": {},
+        "site": {
+            "name": "isc-graduate-portfolio",
+            "logo": "assets\/banner.jpg",
+            "settings": {
+                "lang": "en-US",
+                "publishPagesOn": true,
+                "canonical": true
+            },
+            "created": 1778258523,
+            "updated": 1778262556,
+            "git": {
+                "vendor": "github",
+                "branch": "gh-pages"
+            }
+        },
+        "theme": {
+            "element": "clean-portfolio-theme",
+            "path": "@haxtheweb\/clean-portfolio-theme\/clean-portfolio-theme.js",
+            "name": "Clean Portfolio",
+            "thumbnail": "@haxtheweb\/haxcms-elements\/lib\/theme-screenshots\/theme-clean-portfolio-theme-thumb.jpg",
+            "description": "Start with a blank site using the Clean Portfolio",
+            "category": [
+                "Website"
+            ],
+            "hidden": false,
+            "priority": -10,
+            "terrible": false,
+            "variables": {
+                "icon": "icons:record-voice-over",
+                "hexCode": "#3f51b5",
+                "cssVariable": "--simple-colors-default-theme-light-blue-7"
+            }
+        },
+        "node": {
+            "fields": {}
+        },
+        "platform": {
+            "audience": "expert",
+            "features": {},
+            "allowedBlocks": []
+        }
+    },
+    "items": [
+        {
+            "id": "item-home-default-starter",
+            "indent": 0,
+            "location": "pages\/item-home-default-starter\/index.html",
+            "slug": "about",
+            "order": 0,
+            "parent": null,
+            "title": "About Me",
+            "description": "Edit this page to get started on your HAX site!",
+            "metadata": {
+                "published": true,
+                "hideInMenu": false,
+                "created": "1778258523",
+                "updated": 1778262556,
+                "locked": false,
+                "readtime": "1",
+                "videos": [],
+                "images": [],
+                "status": ""
+            }
+        },
+        {
+            "id": "item-5c4cdc92-93c4-41da-bb7a-c494276aef1b",
+            "indent": 0,
+            "location": "pages\/item-5c4cdc92-93c4-41da-bb7a-c494276aef1b\/index.html",
+            "slug": "competencies\/domain-1",
+            "order": 0,
+            "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "title": "Domain 1",
+            "description": "",
+            "metadata": {
+                "created": "1778262468",
+                "updated": 1778262643,
+                "images": [],
+                "videos": [],
+                "published": true,
+                "hideInMenu": false,
+                "locked": false,
+                "readtime": 1,
+                "status": ""
+            }
+        },
+        {
+            "id": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "indent": 0,
+            "location": "pages\/item-1b37e4d8-d06b-48ba-9209-c49e5547481d\/index.html",
+            "slug": "competencies",
+            "order": 1,
+            "parent": null,
+            "title": "Competencies",
+            "description": "TimelinelAreas of ExpertiseCurriculum VitaeShare a link to your most up-to-date CV in NIH-style!",
+            "metadata": {
+                "created": "1778260765",
+                "updated": 1778265500,
+                "images": [],
+                "videos": [],
+                "published": true,
+                "hideInMenu": false,
+                "locked": false,
+                "readtime": 1,
+                "status": ""
+            }
+        },
+        {
+            "id": "item-4231bb9a-2190-4550-826b-6b785e7a692c",
+            "indent": 0,
+            "location": "pages\/item-4231bb9a-2190-4550-826b-6b785e7a692c\/index.html",
+            "slug": "competencies\/domain-2",
+            "order": 1,
+            "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "title": "Domain 2",
+            "description": "",
+            "metadata": {
+                "locked": false,
+                "created": 1778262556,
+                "images": [],
+                "videos": [],
+                "updated": 1778262623,
+                "published": true,
+                "hideInMenu": false,
+                "readtime": 1
+            }
+        },
+        {
+            "id": "item-a4e2aa62-e542-4a88-85cf-48516227e7a9",
+            "indent": 0,
+            "location": "pages\/item-a4e2aa62-e542-4a88-85cf-48516227e7a9\/index.html",
+            "slug": "competencies\/domain-3",
+            "order": 2,
+            "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "title": "Domain 3",
+            "description": "",
+            "metadata": {
+                "locked": false,
+                "created": 1778262556,
+                "images": [],
+                "videos": [],
+                "updated": 1778262662,
+                "published": true,
+                "hideInMenu": false,
+                "readtime": 1
+            }
+        },
+        {
+            "id": "item-3187c8f4-8546-433a-b713-9f4f3c855677",
+            "indent": 0,
+            "location": "pages\/item-3187c8f4-8546-433a-b713-9f4f3c855677\/index.html",
+            "slug": "competencies\/domain-4",
+            "order": 3,
+            "parent": "item-1b37e4d8-d06b-48ba-9209-c49e5547481d",
+            "title": "Domain 4",
+            "description": "",
+            "metadata": {
+                "locked": false,
+                "created": 1778262556,
+                "images": [],
+                "videos": [],
+                "updated": 1778262682,
+                "published": true,
+                "hideInMenu": false,
+                "readtime": 1
+            }
+        },
+        {
+            "id": "item-1746167d-eda1-442e-bf66-c36cb2b6c4ec",
+            "indent": 0,
+            "location": "pages\/item-1746167d-eda1-442e-bf66-c36cb2b6c4ec\/index.html",
+            "slug": "specialization",
+            "order": 2,
+            "parent": null,
+            "title": "Specialization",
+            "description": "Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace",
+            "metadata": {
+                "created": "1778260812",
+                "updated": 1778265286,
+                "images": [],
+                "videos": [],
+                "published": true,
+                "hideInMenu": false,
+                "locked": false,
+                "readtime": 1,
+                "status": ""
+            }
+        },
+        {
+            "id": "item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072",
+            "indent": 0,
+            "location": "pages\/item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072\/index.html",
+            "slug": "publications",
+            "order": 3,
+            "parent": null,
+            "title": "Publications",
+            "description": "<Placeholder for citation-builder tag>",
+            "metadata": {
+                "created": "1778260850",
+                "updated": 1778265294,
+                "images": [],
+                "videos": [],
+                "published": true,
+                "hideInMenu": false,
+                "locked": false,
+                "readtime": 1,
+                "status": ""
+            }
+        }
+    ],
+    "location": null
+}

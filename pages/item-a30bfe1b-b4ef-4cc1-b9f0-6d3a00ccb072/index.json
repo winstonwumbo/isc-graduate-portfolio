@@ -1,0 +1,22 @@
+{
+    "id": "item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072",
+    "indent": 0,
+    "location": "pages/item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072/index.json",
+    "slug": "publications",
+    "order": 3,
+    "parent": null,
+    "title": "Publications",
+    "description": "<Placeholder for citation-builder tag>",
+    "metadata": {
+        "created": "1778260850",
+        "updated": 1778265294,
+        "images": [],
+        "videos": [],
+        "published": true,
+        "hideInMenu": false,
+        "locked": false,
+        "readtime": 1,
+        "status": ""
+    },
+    "content": "\n<p data-style-guide=\"style-1\" data-design-treatment=\"dropCap-sm\" data-accent=\"2\" data-border-radius=\"md\">Share what you've published, which journals you publish to, and the organizations you work with! We want to hear the impact factor of your works. Make sure to include both a DOI and direct link to each item (when possible)!</p>\n<p>&#60;Placeholder for citation-builder tag&#62;</p>\n"
+}

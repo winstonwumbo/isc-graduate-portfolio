@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>item-3187c8f4-8546-433a-b713-9f4f3c855677</id>
+<indent>0</indent>
+<location>pages/item-3187c8f4-8546-433a-b713-9f4f3c855677/index.xml</location>
+<slug>competencies/domain-4</slug>
+<order>3</order>
+<parent>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</parent>
+<title>Domain 4</title>
+<description></description>
+<metadata>
+<locked></locked>
+<created>1778262556</created>
+<images>
+</images>
+<videos>
+</videos>
+<updated>1778262682</updated>
+<published>1</published>
+<hideInMenu></hideInMenu>
+<readtime>1</readtime>
+</metadata>
+<content><![CDATA[
+<p></p>
+]]></content>
+</item>

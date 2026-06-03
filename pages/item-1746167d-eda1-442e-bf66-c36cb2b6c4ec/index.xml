@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>item-1746167d-eda1-442e-bf66-c36cb2b6c4ec</id>
+<indent>0</indent>
+<location>pages/item-1746167d-eda1-442e-bf66-c36cb2b6c4ec/index.xml</location>
+<slug>specialization</slug>
+<order>2</order>
+<parent></parent>
+<title>Specialization</title>
+<description>Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace</description>
+<metadata>
+<created>1778260812</created>
+<updated>1778265286</updated>
+<images>
+</images>
+<videos>
+</videos>
+<published>1</published>
+<hideInMenu></hideInMenu>
+<locked></locked>
+<readtime>1</readtime>
+<status></status>
+</metadata>
+<content><![CDATA[
+<p data-style-guide="style-1" data-design-treatment="dropCap-sm" data-accent="2" data-border-radius="md">Showcase the depth of your knowledge and the quality of your work. Describe the specific topics you have explored through research, advanced coursework, or independent study. Be sure to include relevant figures and links to enhance each statement!</p>
+<grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-1">Area of Specialization</h2><p slot="col-1">Tell us about your current research focus, state of projects, and your desired end goal for each!</p><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-2">Best Example of Work</h2><p slot="col-2">Tell us about your most impressive research contribution! What are you proud of as a portfolio piece?</p></grid-plate>
+]]></content>
+</item>

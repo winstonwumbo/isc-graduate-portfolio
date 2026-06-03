@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+<id>item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072</id>
+<indent>0</indent>
+<location>pages/item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072/index.xml</location>
+<slug>publications</slug>
+<order>3</order>
+<parent></parent>
+<title>Publications</title>
+<description>&lt;Placeholder for citation-builder tag&gt;</description>
+<metadata>
+<created>1778260850</created>
+<updated>1778265294</updated>
+<images>
+</images>
+<videos>
+</videos>
+<published>1</published>
+<hideInMenu></hideInMenu>
+<locked></locked>
+<readtime>1</readtime>
+<status></status>
+</metadata>
+<content><![CDATA[
+<p data-style-guide="style-1" data-design-treatment="dropCap-sm" data-accent="2" data-border-radius="md">Share what you've published, which journals you publish to, and the organizations you work with! We want to hear the impact factor of your works. Make sure to include both a DOI and direct link to each item (when possible)!</p>
+<p>&#60;Placeholder for citation-builder tag&#62;</p>
+]]></content>
+</item>

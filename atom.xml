@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>isc-graduate-portfolio</title>
+  <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/" rel="self" />
+  <subtitle>skeleton from-skeleton</subtitle>
+  <updated>2026-05-08T13:49:16-04:00</updated>
+  <author>
+      <name></name>
+  </author>
+  <id>https://haxcms.ddev.site/sites/isc-graduate-portfolio/</id>\n  <entry>
+    <title>About Me</title>
+    <id>item-home-default-starter</id>
+    <updated>2026-05-08T13:49:16-04:00</updated>
+    <published>2026-05-08T12:42:03-04:00</published>
+    <summary>Edit this page to get started on your HAX site!</summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/about"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-1029919739">Name&#160;&#183; Major</h2>
+<grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive>
+
+<p slot="col-1" data-style-guide="style-1" data-design-treatment="dropCap-sm" data-accent="2" data-border-radius="md">Use this page to provide a brief, friendly introduction to yourself. Share your name, your field of study, and what defines your academic identity.</p><media-image source="https://dummyimage.com/300x200/000/fff" card accent-color="grey" size="wide" offset="none" slot="col-2" caption="Provide a professional headshot here!" modal-title="Provide a professional headshot here!" _has-caption></media-image>
+</grid-plate>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2--1145405553">Personal Statement</h2>
+<p>Describe where you're coming from: your educational background, the experiences that shaped your path, and what led you to your current field. This is your chance to tell your story in your own voice.</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-1052047729">Social Media</h2>
+<p></p>
+ ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>Competencies</title>
+    <id>item-1b37e4d8-d06b-48ba-9209-c49e5547481d</id>
+    <updated>2026-05-08T14:38:20-04:00</updated>
+    <published>2026-05-08T13:19:25-04:00</published>
+    <summary>TimelinelAreas of ExpertiseCurriculum VitaeShare a link to your most up-to-date CV in NIH-style!</summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<p data-style-guide="style-1" data-design-treatment="dropCap-sm" data-accent="2" data-border-radius="md">Describe a snapshot of your academic and professional development. This page should highlight: your prior experience, what you've mastered, and what your plans are. Keep your content current and revisit it each semester!</p>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2--2012006303">Your Timeline</h2>
+<p>&#60;Placeholder for career-timeline tag&#62;</p>
+<grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-1">Areas of Expertise</h2><ul slot="col-1"><li>Share a list of the theoretical orientation, methodological approaches, technical competencies, and/or professional competencies that you feel strongest in</li></ul>
+
+
+
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-2">Curriculum Vitae</h2><p slot="col-2"><i>Provide your most up-to-date CV in NIH-style!</i></p>
+
+
+
+<iframe-loader slot="col-2" height="1000" width="100%" source="https://www.cte.iup.edu/cte/Resources/PDF_TestPage.pdf" is-pdf><iframe slot="col-2" height="1000" width="100%" src="https://www.cte.iup.edu/cte/Resources/PDF_TestPage.pdf"></iframe></iframe-loader>
+
+
+
+
+</grid-plate>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-492572441">Certifications</h2>
+<p>Include links to any formal certifications or licenses you have earned. This includes SARI and CITI training programs!</p>
+<ul><li><a href="https://hax.psu.edu" target="_blank">Link to a certification</a></li>
+
+
+
+</ul>
+<h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" id="h2-555753100">Future Aspirations</h2>
+<p>Where are you going from here? Describe your short-term and long-term professional goals. What roles, projects, or impact are you working toward?</p>
+ ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>Specialization</title>
+    <id>item-1746167d-eda1-442e-bf66-c36cb2b6c4ec</id>
+    <updated>2026-05-08T14:34:46-04:00</updated>
+    <published>2026-05-08T13:20:12-04:00</published>
+    <summary>Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace</summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/specialization"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<p data-style-guide="style-1" data-design-treatment="dropCap-sm" data-accent="2" data-border-radius="md">Showcase the depth of your knowledge and the quality of your work. Describe the specific topics you have explored through research, advanced coursework, or independent study. Be sure to include relevant figures and links to enhance each statement!</p>
+<grid-plate item-margin="16" item-padding="16" layout="1-1" disable-responsive><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-1">Area of Specialization</h2><p slot="col-1">Tell us about your current research focus, state of projects, and your desired end goal for each!</p><h2 data-style-guide="headline" data-design-treatment="vert" data-primary="8" data-padding="xs" data-border-radius="xs" slot="col-2">Best Example of Work</h2><p slot="col-2">Tell us about your most impressive research contribution! What are you proud of as a portfolio piece?</p></grid-plate>
+ ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>Publications</title>
+    <id>item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072</id>
+    <updated>2026-05-08T14:34:54-04:00</updated>
+    <published>2026-05-08T13:20:50-04:00</published>
+    <summary>&lt;Placeholder for citation-builder tag&gt;</summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/publications"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<p data-style-guide="style-1" data-design-treatment="dropCap-sm" data-accent="2" data-border-radius="md">Share what you've published, which journals you publish to, and the organizations you work with! We want to hear the impact factor of your works. Make sure to include both a DOI and direct link to each item (when possible)!</p>
+<p>&#60;Placeholder for citation-builder tag&#62;</p>
+ ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>Domain 1</title>
+    <id>item-5c4cdc92-93c4-41da-bb7a-c494276aef1b</id>
+    <updated>2026-05-08T13:50:43-04:00</updated>
+    <published>2026-05-08T13:47:48-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-1"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<p></p>
+ ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>Domain 2</title>
+    <id>item-4231bb9a-2190-4550-826b-6b785e7a692c</id>
+    <updated>2026-05-08T13:50:23-04:00</updated>
+    <published>2026-05-08T13:49:16-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-2"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<p></p>
+ ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>Domain 3</title>
+    <id>item-a4e2aa62-e542-4a88-85cf-48516227e7a9</id>
+    <updated>2026-05-08T13:51:02-04:00</updated>
+    <published>2026-05-08T13:49:16-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-3"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<p></p>
+ ]]>
+    </content>
+  </entry>\n  <entry>
+    <title>Domain 4</title>
+    <id>item-3187c8f4-8546-433a-b713-9f4f3c855677</id>
+    <updated>2026-05-08T13:51:22-04:00</updated>
+    <published>2026-05-08T13:49:16-04:00</published>
+    <summary></summary>
+    <link href="https://haxcms.ddev.site/sites/isc-graduate-portfolio/competencies/domain-4"/>
+    \n    <content type="html">
+      <![CDATA[ 
+<p></p>
+ ]]>
+    </content>
+  </entry>
+</feed>

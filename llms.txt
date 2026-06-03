@@ -1,0 +1,28 @@
+# isc-graduate-portfolio
+
+> skeleton from-skeleton
+
+HAXcms is a file-based CMS: authored pages and metadata are stored as portable files, not locked into a database-only workflow.
+The canonical site structure is `site.json`, represented in JSON Outline Schema (`id`, `parent`, `order`, `slug`, `location`, and `metadata`).
+Use HAX CLI and ecosystem tooling to maintain human-authored content while keeping machine-readable outputs synchronized.
+Managed files (feeds, search indexes, manifests, and this `llms.txt`) are generated artifacts and should be rebuilt by tooling.
+
+## Core resources
+- [site.json](https://haxcms.ddev.site/sites/isc-graduate-portfolio/site.json): Canonical site manifest and navigation tree in JSON Outline Schema format.
+- [llms.txt](https://haxcms.ddev.site/sites/isc-graduate-portfolio/llms.txt): LLM-oriented guide to this site and its machine-readable resources.
+
+## Pages
+- [About Me](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-home-default-starter/index.md): Edit this page to get started on your HAX site!
+- [Domain 1](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-5c4cdc92-93c4-41da-bb7a-c494276aef1b/index.md)
+- [Competencies](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-1b37e4d8-d06b-48ba-9209-c49e5547481d/index.md): TimelinelAreas of ExpertiseCurriculum VitaeShare a link to your most up-to-date CV in NIH-style!
+- [Domain 2](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-4231bb9a-2190-4550-826b-6b785e7a692c/index.md)
+- [Domain 3](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-a4e2aa62-e542-4a88-85cf-48516227e7a9/index.md)
+- [Domain 4](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-3187c8f4-8546-433a-b713-9f4f3c855677/index.md)
+- [Specialization](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-1746167d-eda1-442e-bf66-c36cb2b6c4ec/index.md): Area of SpecializationColumn one content to replaceBest Example of WorkColumn two content to replace
+- [Publications](https://haxcms.ddev.site/sites/isc-graduate-portfolio/pages/item-a30bfe1b-b4ef-4cc1-b9f0-6d3a00ccb072/index.md): <Placeholder for citation-builder tag>
+
+## Optional
+- [Search index](https://haxcms.ddev.site/sites/isc-graduate-portfolio/lunrSearchIndex.json): Lunr corpus for quick full-text retrieval.
+- [RSS feed](https://haxcms.ddev.site/sites/isc-graduate-portfolio/rss.xml): Site updates in RSS format.
+- [Atom feed](https://haxcms.ddev.site/sites/isc-graduate-portfolio/atom.xml): Site updates in Atom format.
+- [Sitemap](https://haxcms.ddev.site/sites/isc-graduate-portfolio/sitemap.xml): URL-level discovery map for the published site.
